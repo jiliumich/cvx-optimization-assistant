@@ -55,7 +55,29 @@ It stores problem text and numbers in plain text, so don't enable it for confide
 I hand-read 6 (5 correct, 1 partial, since fixed), a model graded 24 more (21 correct, 2 partial, 1 wrong: 7.9),
 and the book has no answer key. Data in these runs is invented by the LLM, so numeric results are not comparable
 to anything. `book.txt` and `problems.json` hold text from the book; they are git-ignored and not
-included in this repo. To reproduce the benchmark, supply your own copy of the book and run `extract_problems.py`.
+included in this repo (see below to rebuild them from your own copy).
+
+### Reproducing the benchmark
+Needs your own copy of the book's PDF and a working LLM backend (see Setup).
+```bash
+# 1. PDF -> text. The original book.txt was made outside this repo; its page breaks are form feeds,
+#    which is what poppler's pdftotext produces. Any extractor that keeps the "Exercises" headings
+#    and the "4.12 ..." numbering should work, but equations come out garbled either way.
+pdftotext -layout book.pdf book.txt
+
+python extract_problems.py   # 2. book.txt -> problems.json (337 exercises, by "Exercises" heading + numbering)
+python classify.py           # 3. LLM picks word problems -> word_problems.json (29 ids)
+python run_batch.py $(python -c "import json;print(*json.load(open('word_problems.json')))")
+                             # 4. LLM writes a model per exercise (up to 2 retries) -> out/<id>.py, results.jsonl
+python judge.py              # 5. LLM grades each model -> judgments.json (correct / partial / wrong)
+```
+Notes:
+- The backend is whatever `CVX_BACKEND` selects. The `cli` default does not pass `--model`, so it uses your
+  Claude Code default; the `api` backend uses `MODEL` in `assistant.py`. Results differ by model.
+- The model judging in step 5 is the same family that wrote the models, so treat its verdicts as a screen, not proof.
+- The 6 hand-read exercises (5 correct, 1 partial, since fixed) are mentioned above but their notes are not kept.
+- `judge.py` takes ids as arguments to *skip* (the hand-read ones); `run_batch.py` appends to `results.jsonl`.
+- Steps 3-5 call the LLM once per problem or more, so they use quota.
 
 ## Known limitations
 - Process isolation is not a security sandbox. Do not run untrusted input.
