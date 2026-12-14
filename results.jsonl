@@ -1,0 +1,64 @@
+{"id": "4.12", "dcp": true, "status": "optimal", "objective": 9.538598196725165, "max_violation": 9.292714020748539e-13, "flags": [], "tries": 1}
+{"id": "4.16", "dcp": true, "status": "optimal", "objective": 6.642846692182049, "max_violation": 1.0612241085894425e-09, "flags": [], "tries": 1}
+{"id": "4.17", "dcp": true, "status": "optimal", "objective": 6.876232109430837, "max_violation": 1.2132022822904076e-10, "flags": [], "tries": 1}
+{"id": "4.20", "bisect_gamma": 2.3076923284224904, "bisect_sense": "max", "dcp": true, "status": "optimal", "objective": 0.0, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.12", "dcp": true, "status": "optimal", "objective": 12.520467831463801, "max_violation": 3.719008915231207e-15, "flags": [], "tries": 1}
+{"id": "4.30", "dcp": true, "status": "optimal", "objective": -5.443499365126101, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.57", "dcp": true, "status": "optimal", "objective": 0.5863532767495633, "max_violation": 7.134430823896309e-10, "flags": [], "tries": 1}
+{"id": "4.16", "dcp": true, "status": "optimal", "objective": 0.26465907471967104, "max_violation": 8.154876333122388e-11, "flags": [], "tries": 1}
+{"id": "4.17", "dcp": true, "status": "optimal", "objective": 23.3092011914691, "max_violation": 1.1462262250461208e-09, "flags": [], "tries": 1}
+{"id": "4.20", "bisect_gamma": 2.9797109627970713, "bisect_sense": "max", "dcp": true, "status": "optimal", "objective": 0.0, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.58", "dcp": true, "status": "optimal", "objective": 5.527293440390693, "max_violation": 2.063335990953874e-08, "flags": [], "tries": 1}
+{"id": "4.60", "dcp": true, "status": "optimal", "objective": 0.04215034711865671, "max_violation": 5.676822345535015e-10, "flags": [], "tries": 1}
+{"id": "4.61", "dcp": true, "status": "optimal", "objective": 1.12372081058067, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.62", "dcp": true, "status": "optimal", "objective": 6.274448613538926, "max_violation": 3.0603313661003995e-08, "flags": [], "tries": 1}
+{"id": "4.63", "dcp": true, "status": "optimal", "objective": 3.0814879110195774e-33, "max_violation": 0.0, "flags": ["objective_is_zero"], "tries": 1}
+{"id": "4.64", "dcp": true, "status": "optimal", "objective": 2.260671082915525, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.65", "dcp": true, "status": "optimal", "objective": 402.6684423192276, "max_violation": 1.0139126786157249e-05, "flags": [], "tries": 1}
+{"id": "4.30", "dcp": true, "status": "optimal", "objective": 6.684611694426949, "max_violation": 2.123104381025616e-09, "flags": [], "tries": 2}
+{"id": "4.57", "dcp": true, "status": "optimal", "objective": 0.6340978997686927, "max_violation": 6.002909280766744e-10, "flags": [], "tries": 1}
+{"id": "4.58", "dcp": true, "status": "optimal", "objective": 7.642292515004165, "max_violation": 6.927791673660977e-14, "flags": [], "tries": 1}
+{"id": "4.60", "dcp": true, "status": "optimal", "objective": 0.04879016272658434, "max_violation": 6.890845671847501e-10, "flags": [], "tries": 1}
+{"id": "4.61", "dcp": true, "status": "optimal", "objective": 1.1329767274482336, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.62", "dcp": true, "status": "optimal", "objective": 4.963443095129634, "max_violation": 2.2536580601695277e-08, "flags": [], "tries": 1}
+{"id": "5.38", "dcp": true, "status": "optimal", "objective": 13.63636363636363, "max_violation": 2.220446049250313e-16, "flags": [], "tries": 1}
+{"id": "6.10", "dcp": true, "status": "optimal", "objective": 0.07687385822092373, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.1", "dcp": true, "status": "optimal", "objective": 19.270636873929472, "max_violation": 1.6932233393163187e-11, "flags": [], "tries": 1}
+{"id": "7.3", "dcp": true, "status": "optimal", "objective": -28.064938898529803, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.63", "dcp": true, "status": "optimal", "objective": -0.018283392585068562, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.64", "dcp": true, "status": "optimal", "objective": 2.2088749557425937, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.65", "dcp": true, "status": "optimal", "objective": 435.1097023572051, "max_violation": 0.000157167970425832, "flags": [], "tries": 1}
+{"id": "5.38", "dcp": true, "status": "optimal", "objective": 9.52380952380956, "max_violation": 4.263256414560601e-14, "flags": [], "tries": 1}
+{"id": "7.4", "dcp": true, "status": "optimal", "objective": -160.18700244125898, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.5", "dcp": true, "status": "optimal", "objective": -617.9356700335345, "max_violation": 1.2610162025694649e-08, "flags": [], "tries": 1}
+{"id": "7.7", "dcp": true, "status": "optimal", "objective": 159.61648362842809, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.8", "dcp": true, "status": "optimal", "objective": 31.32134880011854, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "6.10", "dcp": true, "status": "optimal", "objective": 0.06396106348606126, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.1", "dcp": true, "status": "optimal", "objective": -9.433900193066108, "max_violation": 4.4940495769196787e-11, "flags": [], "tries": 1}
+{"id": "7.3", "dcp": true, "status": "optimal", "objective": -14.145308342072173, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.4", "dcp": true, "status": "optimal", "objective": -1051.6369886593902, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.5", "dcp": true, "status": "optimal", "objective": -49.99167279508389, "max_violation": 7.53956208576767e-09, "flags": [], "tries": 1}
+{"id": "7.7", "dcp": true, "status": "optimal", "objective": -0.02435099147633224, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.8", "dcp": true, "status": "optimal", "objective": 46.96239694056333, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.9", "dcp": true, "status": "optimal", "objective": 3.6715726683908807, "max_violation": 9.115971866258121e-16, "flags": [], "tries": 1}
+{"id": "8.9", "dcp": true, "status": "optimal", "objective": 0.038954383507103785, "max_violation": 1.354472090042691e-14, "flags": [], "tries": 1}
+{"id": "8.10", "bisect_gamma": 0.9714302787479028, "bisect_sense": "max", "dcp": true, "status": "optimal", "objective": 0.0, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "8.26", "dcp": true, "status": "optimal", "objective": 19.333333333333336, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "7.9", "dcp": true, "status": "optimal", "objective": -29.070675910394364, "max_violation": 5.445154993566348e-09, "flags": [], "tries": 2}
+{"id": "8.9", "dcp": true, "status": "optimal", "objective": NaN, "max_violation": 1.980454430205345e-09, "flags": [], "tries": 1}
+{"id": "8.10", "bisect_gamma": 0.4280560795767483, "bisect_sense": "min", "dcp": true, "status": "optimal", "objective": 0.0, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "8.26", "dcp": true, "status": "optimal", "objective": 18.5, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "8.27", "dcp": true, "status": "optimal", "objective": 0.0, "max_violation": 0.0, "flags": ["objective_is_zero"], "tries": 1}
+{"id": "9.25", "dcp": true, "status": "optimal", "objective": 10.520455066277373, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "10.11", "dcp": true, "status": "optimal", "objective": 3.936671260617876, "max_violation": 2.043059055267804e-10, "flags": [], "tries": 1}
+{"id": "10.14", "dcp": true, "status": "optimal", "objective": 0.06227157723660234, "max_violation": 2.1155013296692005e-09, "flags": [], "tries": 1}
+{"id": "8.27", "dcp": true, "status": "optimal", "objective": 2.693503854093856, "max_violation": 1.1102230246251565e-16, "flags": [], "tries": 1}
+{"id": "9.25", "dcp": true, "status": "optimal", "objective": 10.520455066912664, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "10.11", "dcp": true, "status": "optimal", "objective": 11.09346473485447, "max_violation": 1.9361023895214657e-09, "flags": [], "tries": 1}
+{"id": "10.14", "dcp": true, "status": "optimal", "objective": -0.06227157723660234, "max_violation": 2.1155013296692005e-09, "flags": [], "tries": 1}
+{"id": "11.20", "dcp": true, "status": "optimal", "objective": -4.2865353304556315, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "11.20", "dcp": true, "status": "optimal", "objective": -2.9122326515020793, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "8.9", "dcp": true, "status": "optimal", "objective": 0.010759343214758132, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.63", "dcp": true, "status": "optimal", "objective": -0.06896551724137932, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "8.27", "dcp": true, "status": "optimal", "objective": 1.0000000001363873, "max_violation": 0.0, "flags": [], "tries": 1}
+{"id": "4.63", "dcp": true, "status": "optimal", "objective": 7.075808402891908, "outer": {"best_param": 5.973964497079065}, "flags": [], "tries": 1}

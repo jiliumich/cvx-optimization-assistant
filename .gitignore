@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Run logs (contain problem text and numbers in plain text)
+logs/
+
+# Copyrighted book content (Boyd & Vandenberghe) - do not redistribute
+book.txt
+problems.json
+
+# Secrets
+.env
+*.key
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

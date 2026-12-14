@@ -1,0 +1,98 @@
+{
+ "4.12": {
+  "verdict": "correct",
+  "reason": "The model is an LP with cost sum c_ij x_ij, flow conservation (column sums for inflow + b - row sums for outflow = 0), and bounds l_ij <= x_ij <= u_ij, exactly matching the exercise."
+ },
+ "4.16": {
+  "verdict": "correct",
+  "reason": "f(a)=max(|a|, 2|a|-1) is correctly epigraph-modeled by t>=u, t>=-u, t>=2u-1, t>=-2u-1, with x(N)=sum A^(N-1-t) b u(t) = xdes as the equality constraint, giving the proper LP."
+ },
+ "4.20": {
+  "verdict": "correct",
+  "reason": "For fixed gamma the model gives the exact feasibility problem (linear SINR constraints, bounds, group, and received-power constraints) with a bisect_range for the quasiconvex generalized linear-fractional program, which is the standard bisection formulation."
+ },
+ "4.30": {
+  "verdict": "correct",
+  "reason": "The model log-transforms T, r, w and maximizes log(\u03b14 T r\u00b2) (a linear function of the logs), constrains the total cost via log-sum-exp of the three monomial cost terms \u2264 log Cmax, and includes all the box constraints plus w \u2264 0.1r, which is exactly the standard GP formulation in convex form."
+ },
+ "4.57": {
+  "verdict": "correct",
+  "reason": "The model maximizes the concave function c^T x + sum(entr(Px))/ln2 = c^T x - sum y_i log2 y_i over the probability simplex (x>=0, 1^T x=1), with c_j = sum_i p_ij log2 p_ij and 0 log 0 = 0, which is exactly the hinted convex formulation of channel capacity."
+ },
+ "4.60": {
+  "verdict": "correct",
+  "reason": "The model maximizes the sum of \u03c0_j log(p_j^T x) subject to x \u2265 0 and 1^T x = 1, which is exactly the log-optimal investment problem, and it is DCP-compliant as the maximization of a concave function over a polyhedron."
+ },
+ "4.61": {
+  "verdict": "partial",
+  "reason": "Part (b) is correctly formulated (maximizing log p + log(c^T x + d) is concave with -log(1+e^u) as -log_sum_exp(0,u)), but part (a) is only mentioned in a comment and not actually modeled, whereas the exercise asks to formulate both (a) and (b)."
+ },
+ "4.62": {
+  "verdict": "correct",
+  "reason": "R_i = -alpha_i*rel_entr(W_i, W_i+beta_i*P_i) equals alpha_i*W_i*log(1+beta_i*P_i/W_i), which is jointly concave (a perspective function) and gives 0 at W_i=0. Composing it with the concave nondecreasing utility w_i*log(1+R) is DCP-valid, and the equality constraints on total power and bandwidth plus nonnegativity match the problem."
+ },
+ "4.64": {
+  "verdict": "correct",
+  "reason": "The model jointly minimizes the probability-weighted sum of convex per-scenario costs over x and all z_i (here convex quadratic least-squares plus ridge terms), which is exactly the convex reformulation of the two-stage problem."
+ },
+ "4.65": {
+  "verdict": "correct",
+  "reason": "The model minimizes total convex fuel use over the engine power, with power balance, brake, engine and motor limits, battery bounds and periodic battery energy; the convex inequality relaxation of the battery dynamics is standard and tight at the optimum, since a battery that gains less than the dynamics allow never reduces fuel use."
+ },
+ "5.38": {
+  "verdict": "correct",
+  "reason": "The constraints are exactly V^T y = p with y >= 0 (riskless asset r(y1+y2)=1, stock S(u y1 + d y2)=S, option C = payoff_up*y1 + payoff_down*y2); since u != d these fix y uniquely, so C is a single value, matching the exercise's claim."
+ },
+ "6.10": {
+  "verdict": "correct",
+  "reason": "The model uses the right least-squares objective, P \u2aaf 0 for concavity, and the per-coordinate box minimum of (Px+q)_i \u2265 0 (a convex constraint) for monotonicity. It reduces nonnegativity on B to f(l) \u2265 0, which is valid because f is nondecreasing on B."
+ },
+ "7.1": {
+  "verdict": "correct",
+  "reason": "The ML estimate maximizes -(1/a)\u03a3(y_i - a_i^T x) subject to a_i^T x \u2264 y_i, which is equivalent to the LP maximize 1^T A x s.t. Ax \u2264 y, exactly as the model implements."
+ },
+ "7.3": {
+  "verdict": "correct",
+  "reason": "y=1 iff a^T u+b+v \u2264 0, so P(y=1)=\u03a6(-(a^T u+b)) and P(y=0)=\u03a6(a^T u+b); with s=1-2y the log-likelihood is sum log \u03a6(s_i(a^T u_i+b)), which is concave (log_normcdf is concave and the argument is affine), maximized unconstrained as required."
+ },
+ "7.4": {
+  "verdict": "correct",
+  "reason": "The substitution S=R^{-1}, t=R^{-1}a is a bijection, and the model's log-likelihood matches the exercise's expression, including the constant term and the (a-mu)^T S (a-mu) term rewritten as matrix_frac(t,S) - 2 mu^T t + mu^T S mu. The constraint R \u2aaf 2Y is correctly turned into the LMI S \u2ab0 (2Y)^{-1}, so the model is a valid concave maximization of the constrained ML problem."
+ },
+ "7.5": {
+  "verdict": "correct",
+  "reason": "Maximizes the concave log-likelihood sum N_ij log P_ij subject to P \u2265 0, column sums equal to 1, and the equilibrium constraint Pq = q, which is exactly the convex ML formulation for part (b) (and reduces to part (a) when the equilibrium constraint is dropped)."
+ },
+ "7.8": {
+  "verdict": "correct",
+  "reason": "With logistic (log-concave) noise, P(y_i=\u00b11) = F(\u00b1(a_i^T x+b_i)), so the log-likelihood is -sum log(1+exp(-y_i(a_i^T x+b_i)/s)), and minimizing sum logistic(-y_i(a_i^T x+b_i)/s) is the correct convex ML problem (the extra box bound only guards against separable data and is a harmless convex constraint)."
+ },
+ "7.9": {
+  "verdict": "wrong",
+  "reason": "The intended ML problem maximizes sum log p(v_i) with v_i = f^{-1}(y_i) - a_i^T x - b_i, subject to slope bounds on f^{-1} (equivalently l|z_i-z_j| \u2264 |y_i-y_j| \u2264 u|z_i-z_j|), but this model adds a log-Jacobian term sum log(d) with an arbitrary duplicated last-slope term. That changes the objective and so gives a different estimate, even though the secant-slope constraints themselves are right."
+ },
+ "8.10": {
+  "verdict": "correct",
+  "reason": "For a fixed gamma=cos(theta) in [0,1], the constraint gamma*||z_i||*||y_i||_2 <= z_i^T y_i is exactly the angle<=theta condition (a second-order cone constraint), giving a feasibility problem whose feasible set is monotone in gamma, so bisection over gamma in [0,1] solves the quasiconvex minimax angle problem, with linear inequalities F x <= g added (an SOCP feasibility problem at each bisection step)."
+ },
+ "8.26": {
+  "verdict": "correct",
+  "reason": "The model minimizes the sum of squared distances over edges using an incidence matrix with the free positions as variables and the fixed positions stacked in, which is exactly the quadratic placement problem whose optimality conditions are Cu=d1, Cv=d2 with C the free-node Laplacian block (C_ii = degree, C_ij = -number of edges between i and j)."
+ },
+ "9.25": {
+  "verdict": "correct",
+  "reason": "The 2D objective (Huber \u03c8 on X\u2212Y plus \u03bb times squared differences along both grid directions) matches part (b) exactly, and the extra loose bound |X|\u2264100 is non-binding so it doesn't change the problem."
+ },
+ "10.11": {
+  "verdict": "partial",
+  "reason": "The model correctly sets up the resource allocation problem (min sum f_i(x_i) s.t. sum x_i = b) and the comments give the right O(n) answers for (a)-(c), but the exercise asks for complexity analysis and the code only builds the base problem without implementing or demonstrating the reduced-problem, dual, or KKT Newton steps (and the dual comment's sign/detail is only sketched)."
+ },
+ "10.14": {
+  "verdict": "correct",
+  "reason": "The model maximizes expected log return sum_j pi_j log(p_j^T x) subject to 1^T x = 1 with no x >= 0 constraint, which matches the exercise's equality-constrained log-optimal problem with the given data (the Newton's-method solution method is an algorithm choice, not a formulation difference)."
+ },
+ "11.20": {
+  "verdict": "correct",
+  "reason": "With U_i = w_i log x_i, V_i(\u03bb) = w_i log w_i \u2212 w_i \u2212 w_i log(\u2212\u03bb), and the dual is minimize c\u1d40\u03bc + \u03a3 V_i(\u2212(A\u1d40\u03bc)_i) subject to \u03bc \u2265 0. The model matches this exactly, with the domain restriction (A\u1d40\u03bc)_i > 0 enforced by the log."
+ }
+}

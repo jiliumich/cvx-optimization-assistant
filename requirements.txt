@@ -1,0 +1,5 @@
+cvxpy>=1.9
+numpy
+pandas
+streamlit
+anthropic   # only needed for CVX_BACKEND=api
